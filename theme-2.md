@@ -1,0 +1,11 @@
+theme=Catppuccin Latte
+window-height=30
+window-width=110
+
+title="Oh, hello"
+window-title-font-family="MonoLisa Variable"
+
+font-family="MonoLisa Variable"
+font-size=14
+font-feature=-liga
+font-thicken=true 
